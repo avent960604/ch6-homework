@@ -1,0 +1,3 @@
+﻿  10-9.cpp
+C:\Users\X1 Extreme1\Desktop\ch6 homework\10-9\10-9.cpp(39,15): warning C4244: '引數': 將 'time_t' 轉換為 'unsigned int'，由於類型不同，可能導致資料遺失
+  10-9.vcxproj -> C:\Users\X1 Extreme1\Desktop\ch6 homework\10-9\Debug\10-9.exe
